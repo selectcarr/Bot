@@ -3775,6 +3775,14 @@
       "content_key": "market:2026-11-29",
       "channel": "select_carr",
       "message_id": 401
+    },
+    "select_carr|opportunity:r10:e045893304c1112e93ed8c4410a90bc92403e26cce3c4ced5a741dcdbda3afa3": {
+      "status": "notified",
+      "notified_at": "2026-11-29T19:27:24.209374+03:30",
+      "published_at": "2026-11-29T15:56:37.425330+00:00",
+      "content_key": "opportunity:r10:e045893304c1112e93ed8c4410a90bc92403e26cce3c4ced5a741dcdbda3afa3",
+      "channel": "select_carr",
+      "message_id": 402
     }
   },
   "last_health_report_date": "2026-11-28",
