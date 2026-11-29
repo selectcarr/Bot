@@ -3767,6 +3767,14 @@
       "content_key": "opportunity:r10:cdfb06feb654fef911485684d90d4bd7dc8264e87e1d4cbaf355f644482a54fe",
       "channel": "select_carr",
       "message_id": 400
+    },
+    "select_carr|market:2026-11-29": {
+      "status": "notified",
+      "notified_at": "2026-11-29T18:07:47.540622+03:30",
+      "published_at": "2026-11-29T14:37:03.930723+00:00",
+      "content_key": "market:2026-11-29",
+      "channel": "select_carr",
+      "message_id": 401
     }
   },
   "last_health_report_date": "2026-11-28",
