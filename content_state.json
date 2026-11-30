@@ -712,10 +712,26 @@
       "message_ids": [
         405
       ]
+    },
+    "2026-11-30:reel": {
+      "sent_at": "2026-11-30T23:38:30.174063+03:30",
+      "kind": "reel",
+      "family": "mileage_myth",
+      "message_ids": [
+        413
+      ]
+    },
+    "2026-11-30:post": {
+      "sent_at": "2026-11-30T23:38:41.363911+03:30",
+      "kind": "post",
+      "family": "body_paint",
+      "message_ids": [
+        414
+      ]
     }
   },
-  "last_reel_family": "price_vs_value",
-  "last_post_family": "hidden_costs",
+  "last_reel_family": "mileage_myth",
+  "last_post_family": "body_paint",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -3841,9 +3857,9 @@
       "message_id": 411
     }
   },
-  "last_health_report_date": "2026-11-29",
-  "last_health_report_at": "2026-11-29T19:40:07.287500+03:30",
+  "last_health_report_date": "2026-11-30",
+  "last_health_report_at": "2026-11-30T23:38:18.473355+03:30",
   "last_health_report_message_ids": [
-    403
+    412
   ]
 }
