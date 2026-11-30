@@ -3831,6 +3831,14 @@
       "content_key": "market:2026-11-30",
       "channel": "select_carr",
       "message_id": 410
+    },
+    "select_carr|cars:2026-11-30": {
+      "status": "notified",
+      "notified_at": "2026-11-30T23:19:17.750447+03:30",
+      "published_at": "2026-11-30T19:48:28.373412+00:00",
+      "content_key": "cars:2026-11-30",
+      "channel": "select_carr",
+      "message_id": 411
     }
   },
   "last_health_report_date": "2026-11-29",
