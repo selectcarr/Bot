@@ -2520,6 +2520,12 @@
       "content_key": "market:2026-11-30",
       "post_id": "6b0d788a3788edeecc2c0404",
       "published_at": "2026-11-30T13:22:29.252895+00:00"
+    },
+    "select_carr|cars:2026-11-30": {
+      "channel": "select_carr",
+      "content_key": "cars:2026-11-30",
+      "post_id": "6b0dd302bc4a143a84a45b7a",
+      "published_at": "2026-11-30T19:48:28.373412+00:00"
     }
   },
   "story_cursors": {
