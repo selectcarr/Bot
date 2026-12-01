@@ -3855,6 +3855,14 @@
       "content_key": "cars:2026-11-30",
       "channel": "select_carr",
       "message_id": 411
+    },
+    "select_carr|opportunity:r10:6cb29c4778aaa777ca83310aa5ab6e53af6a72c5d31f16517a397346cec7c7cb": {
+      "status": "notified",
+      "notified_at": "2026-12-01T13:00:20.492759+03:30",
+      "published_at": "2026-12-01T09:29:20.199282+00:00",
+      "content_key": "opportunity:r10:6cb29c4778aaa777ca83310aa5ab6e53af6a72c5d31f16517a397346cec7c7cb",
+      "channel": "select_carr",
+      "message_id": 416
     }
   },
   "last_health_report_date": "2026-11-30",
