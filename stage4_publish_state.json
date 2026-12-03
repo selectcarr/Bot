@@ -2562,6 +2562,12 @@
       "content_key": "opportunity:r10:758c644e5fd5e84b222c54de8d3bd94a30e67fb51b41f954916555d4750c4361",
       "post_id": "6b11351ac7b724c15670cbaa",
       "published_at": "2026-12-03T09:23:47.818987+00:00"
+    },
+    "select_carr|market:2026-12-03": {
+      "channel": "select_carr",
+      "content_key": "market:2026-12-03",
+      "post_id": "6b11353bb0294ced79850de6",
+      "published_at": "2026-12-03T09:24:21.125105+00:00"
     }
   },
   "story_cursors": {
