@@ -3895,6 +3895,14 @@
       "content_key": "market:2026-12-02",
       "channel": "select_carr",
       "message_id": 422
+    },
+    "select_carr|opportunity:r10:1c6e1e5e7fd876debf2469e6a83d5457848ece6db7ae78764f8d305114b77324": {
+      "status": "notified",
+      "notified_at": "2026-12-03T06:15:20.100080+03:30",
+      "published_at": "2026-12-02T17:31:59.006401+00:00",
+      "content_key": "opportunity:r10:1c6e1e5e7fd876debf2469e6a83d5457848ece6db7ae78764f8d305114b77324",
+      "channel": "select_carr",
+      "message_id": 423
     }
   },
   "last_health_report_date": "2026-12-02",
