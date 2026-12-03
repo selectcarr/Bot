@@ -3927,6 +3927,22 @@
       "content_key": "opportunity:r10:e499479d35863b7afdee2550b058d8f1deff0f5521f055046d31981f8c97f9fc",
       "channel": "select_carr",
       "message_id": 424
+    },
+    "select_carr|opportunity:r10:758c644e5fd5e84b222c54de8d3bd94a30e67fb51b41f954916555d4750c4361": {
+      "status": "notified",
+      "notified_at": "2026-12-03T12:55:18.615385+03:30",
+      "published_at": "2026-12-03T09:23:47.818987+00:00",
+      "content_key": "opportunity:r10:758c644e5fd5e84b222c54de8d3bd94a30e67fb51b41f954916555d4750c4361",
+      "channel": "select_carr",
+      "message_id": 428
+    },
+    "select_carr|market:2026-12-03": {
+      "status": "notified",
+      "notified_at": "2026-12-03T12:55:19.029001+03:30",
+      "published_at": "2026-12-03T09:24:21.125105+00:00",
+      "content_key": "market:2026-12-03",
+      "channel": "select_carr",
+      "message_id": 429
     }
   },
   "last_health_report_date": "2026-12-03",
