@@ -760,9 +760,17 @@
       "message_ids": [
         427
       ]
+    },
+    "2026-12-04:reel": {
+      "sent_at": "2026-12-04T19:19:21.589834+03:30",
+      "kind": "reel",
+      "family": "hidden_costs",
+      "message_ids": [
+        435
+      ]
     }
   },
-  "last_reel_family": "market_psychology",
+  "last_reel_family": "hidden_costs",
   "last_post_family": "ad_red_flags",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
@@ -3969,9 +3977,9 @@
       "message_id": 433
     }
   },
-  "last_health_report_date": "2026-12-03",
-  "last_health_report_at": "2026-12-03T12:25:00.875711+03:30",
+  "last_health_report_date": "2026-12-04",
+  "last_health_report_at": "2026-12-04T19:19:09.280014+03:30",
   "last_health_report_message_ids": [
-    425
+    434
   ]
 }
