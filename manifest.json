@@ -1,22 +1,29 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-05T15:59:48.009424+00:00",
-  "mode": "market",
-  "stories": [],
-  "market_post": {
-    "key": "market:2026-12-05",
-    "path": "stage4_runtime/post_market.jpeg",
-    "source_post_id": "56650",
-    "source_published_at": "2026-12-05T10:46:56+00:00",
-    "source_tehran_date": "2026-12-05",
-    "fallback_previous_day": false
-  },
+  "generated_at": "2026-12-05T16:32:40.788695+00:00",
+  "mode": "story_queue",
+  "stories": [
+    {
+      "kind": "opportunity",
+      "entity_id": "e9e0c7b749beda1aa7cdb5790c8ddfe9a3cff6dee1bdc8b45d4688433e323636",
+      "key": "opportunity:r10:e9e0c7b749beda1aa7cdb5790c8ddfe9a3cff6dee1bdc8b45d4688433e323636",
+      "path": "stage4_runtime/story_01_opportunity_124430ab91.jpeg"
+    }
+  ],
+  "market_post": null,
   "car_price_key": null,
   "car_price_slides": [],
   "buy_request_story": {
     "enabled": true,
     "source": "sc_intake_submissions"
   },
-  "source_posts_scanned": 237
+  "buyer_seen": 0,
+  "buyer_valid": 0,
+  "buyer_rejected": 0,
+  "buyer_rejection_reasons": {},
+  "opportunity_pending": 16,
+  "story_manual_time_override": false,
+  "story_queue_status": "story_batch_ready",
+  "story_batch_size": 1
 }
