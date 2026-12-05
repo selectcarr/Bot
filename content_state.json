@@ -3999,6 +3999,14 @@
       "content_key": "opportunity:r10:b41c9f36939946b2d0116bd9d8ba6061c17776f61b12e74a8808a1bc203ee38c",
       "channel": "select_carr",
       "message_id": 439
+    },
+    "select_carr|opportunity:r10:57ebab8d3002e469e1f46f6289e5d442adbb6ae45e43ec31d363cba9a423d9d2": {
+      "status": "notified",
+      "notified_at": "2026-12-05T12:35:20.395921+03:30",
+      "published_at": "2026-12-05T09:04:26.330620+00:00",
+      "content_key": "opportunity:r10:57ebab8d3002e469e1f46f6289e5d442adbb6ae45e43ec31d363cba9a423d9d2",
+      "channel": "select_carr",
+      "message_id": 440
     }
   },
   "last_health_report_date": "2026-12-04",
