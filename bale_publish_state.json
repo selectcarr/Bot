@@ -7302,6 +7302,32 @@
         ],
         "caption": "فرصت خرید خودرو\n\nبرای دریافت\n✅بهترین فرصت های خرید و فروش خودروی خودتان\n✅و قیمت روز خودروها\n✅و قیمت طلا و دلار ،\nحتما با ما همراه باشد .\n@select_carr\n@select_carrr"
       }
+    },
+    "bale|opportunity:r10:57ebab8d3002e469e1f46f6289e5d442adbb6ae45e43ec31d363cba9a423d9d2": {
+      "result": {
+        "message_id": 603,
+        "from": {
+          "id": 1342369143,
+          "is_bot": true,
+          "first_name": "",
+          "last_name": ""
+        },
+        "date": 1796461523,
+        "chat": {
+          "id": 4718241208,
+          "type": "group"
+        },
+        "photo": [
+          {
+            "file_id": "423273912:3471786334343274243:1:e824f59e464252b20c9731bd105f6962f0bec7d6d17d58fbff76ad75d4773b50774c770bd4b5d8c0",
+            "file_unique_id": "423273912:3471786334343274243:1:e824f59e464252b20c9731bd105f6962f0bec7d6d17d58fbff76ad75d4773b50774c770bd4b5d8c0",
+            "width": 835,
+            "height": 1465,
+            "file_size": 600728
+          }
+        ],
+        "caption": "فرصت خرید خودرو\n\nبرای دریافت\n✅بهترین فرصت های خرید و فروش خودروی خودتان\n✅و قیمت روز خودروها\n✅و قیمت طلا و دلار ،\nحتما با ما همراه باشد .\n@select_carr\n@select_carrr"
+      }
     }
   }
 }
