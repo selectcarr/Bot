@@ -2675,9 +2675,10 @@
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
   "story_last_kind": "opportunity",
-  "scheduler_last_seen_at": "2026-12-06T16:01:59.205129+00:00",
-  "scheduler_last_tehran_time": "2026-12-06T19:31:59.203598+03:30",
+  "scheduler_last_seen_at": "2026-12-06T16:34:15.370916+00:00",
+  "scheduler_last_tehran_time": "2026-12-06T20:04:15.369964+03:30",
   "scheduler_last_due_modes": [
-    "story_queue"
+    "story_queue",
+    "cars"
   ]
 }
