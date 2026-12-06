@@ -4119,6 +4119,14 @@
       "content_key": "cars:2026-12-06",
       "channel": "select_carr",
       "message_id": 457
+    },
+    "select_carr|opportunity:r10:6d555091042ee3586efed246b25c4171b0cb84f700e91fb0835f904344cc9cb5": {
+      "status": "notified",
+      "notified_at": "2026-12-06T21:45:51.260116+03:30",
+      "published_at": "2026-12-06T18:15:00.287078+00:00",
+      "content_key": "opportunity:r10:6d555091042ee3586efed246b25c4171b0cb84f700e91fb0835f904344cc9cb5",
+      "channel": "select_carr",
+      "message_id": 458
     }
   },
   "last_health_report_date": "2026-12-06",
