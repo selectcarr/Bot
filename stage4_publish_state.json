@@ -2670,6 +2670,12 @@
       "content_key": "cars:2026-12-06",
       "post_id": "6b158eac1c3199c0f2af2d7e",
       "published_at": "2026-12-06T16:35:03.128773+00:00"
+    },
+    "select_carr|opportunity:r10:6d555091042ee3586efed246b25c4171b0cb84f700e91fb0835f904344cc9cb5": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:6d555091042ee3586efed246b25c4171b0cb84f700e91fb0835f904344cc9cb5",
+      "post_id": "6b15a61a53f3e69d92daa590",
+      "published_at": "2026-12-06T18:15:00.287078+00:00"
     }
   },
   "story_cursors": {
@@ -2682,7 +2688,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-06T16:34:28.010651+00:00",
+  "story_last_published_at": "2026-12-06T18:15:00.289671+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
