@@ -2682,6 +2682,12 @@
       "content_key": "market:2026-12-07",
       "post_id": "6b16a1e04d9e3a0d21860c3a",
       "published_at": "2026-12-07T12:09:14.587880+00:00"
+    },
+    "select_carr|cars:2026-12-07": {
+      "channel": "select_carr",
+      "content_key": "cars:2026-12-07",
+      "post_id": "6b1714e602be411e077628ea",
+      "published_at": "2026-12-07T20:20:01.482670+00:00"
     }
   },
   "story_cursors": {
