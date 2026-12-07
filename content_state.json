@@ -4127,6 +4127,14 @@
       "content_key": "opportunity:r10:6d555091042ee3586efed246b25c4171b0cb84f700e91fb0835f904344cc9cb5",
       "channel": "select_carr",
       "message_id": 458
+    },
+    "select_carr|market:2026-12-07": {
+      "status": "notified",
+      "notified_at": "2026-12-07T15:40:14.364992+03:30",
+      "published_at": "2026-12-07T12:09:14.587880+00:00",
+      "content_key": "market:2026-12-07",
+      "channel": "select_carr",
+      "message_id": 460
     }
   },
   "last_health_report_date": "2026-12-06",
