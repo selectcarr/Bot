@@ -4135,6 +4135,14 @@
       "content_key": "market:2026-12-07",
       "channel": "select_carr",
       "message_id": 460
+    },
+    "select_carr|cars:2026-12-07": {
+      "status": "notified",
+      "notified_at": "2026-12-07T23:50:59.604729+03:30",
+      "published_at": "2026-12-07T20:20:01.482670+00:00",
+      "content_key": "cars:2026-12-07",
+      "channel": "select_carr",
+      "message_id": 461
     }
   },
   "last_health_report_date": "2026-12-06",
