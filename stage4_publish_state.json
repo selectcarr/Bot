@@ -2712,6 +2712,12 @@
       "content_key": "market:2026-12-10",
       "post_id": "6b1a697b9e60d6d5f691dec8",
       "published_at": "2026-12-10T08:57:41.757221+00:00"
+    },
+    "select_carr|opportunity:r10:3e93bcc8020a616f47e432ecbf2a582e7cd1a14fe758d6d539eb99f8ee04b728": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:3e93bcc8020a616f47e432ecbf2a582e7cd1a14fe758d6d539eb99f8ee04b728",
+      "post_id": "6b1a78999e60d6d5f6968dfd",
+      "published_at": "2026-12-10T10:02:12.151703+00:00"
     }
   },
   "story_cursors": {
@@ -2724,7 +2730,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-10T08:57:10.154300+00:00",
+  "story_last_published_at": "2026-12-10T10:02:12.153344+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
