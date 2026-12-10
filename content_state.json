@@ -4215,6 +4215,14 @@
       "content_key": "opportunity:r10:3e93bcc8020a616f47e432ecbf2a582e7cd1a14fe758d6d539eb99f8ee04b728",
       "channel": "select_carr",
       "message_id": 475
+    },
+    "select_carr|opportunity:r10:aedeb9115b612c59a882a3b545fc34e67c7a5eaf139dbb170d6c0e60b5aaef5a": {
+      "status": "notified",
+      "notified_at": "2026-12-10T14:40:56.033927+03:30",
+      "published_at": "2026-12-10T11:09:55.599578+00:00",
+      "content_key": "opportunity:r10:aedeb9115b612c59a882a3b545fc34e67c7a5eaf139dbb170d6c0e60b5aaef5a",
+      "channel": "select_carr",
+      "message_id": 476
     }
   },
   "last_health_report_date": "2026-12-10",
