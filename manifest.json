@@ -1,14 +1,14 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-10T10:01:57.588597+00:00",
+  "generated_at": "2026-12-10T11:09:43.902367+00:00",
   "mode": "story_queue",
   "stories": [
     {
       "kind": "opportunity",
-      "entity_id": "3e93bcc8020a616f47e432ecbf2a582e7cd1a14fe758d6d539eb99f8ee04b728",
-      "key": "opportunity:r10:3e93bcc8020a616f47e432ecbf2a582e7cd1a14fe758d6d539eb99f8ee04b728",
-      "path": "stage4_runtime/story_01_opportunity_da71c67e8c.jpeg"
+      "entity_id": "aedeb9115b612c59a882a3b545fc34e67c7a5eaf139dbb170d6c0e60b5aaef5a",
+      "key": "opportunity:r10:aedeb9115b612c59a882a3b545fc34e67c7a5eaf139dbb170d6c0e60b5aaef5a",
+      "path": "stage4_runtime/story_01_opportunity_9820b1cdf0.jpeg"
     }
   ],
   "market_post": null,
@@ -22,7 +22,7 @@
   "buyer_valid": 0,
   "buyer_rejected": 0,
   "buyer_rejection_reasons": {},
-  "opportunity_pending": 29,
+  "opportunity_pending": 28,
   "story_manual_time_override": false,
   "story_queue_status": "story_batch_ready",
   "story_batch_size": 1
