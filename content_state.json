@@ -880,10 +880,26 @@
       "message_ids": [
         489
       ]
+    },
+    "2026-12-14:reel": {
+      "sent_at": "2026-12-14T02:16:18.814741+03:30",
+      "kind": "reel",
+      "family": "hidden_costs",
+      "message_ids": [
+        494
+      ]
+    },
+    "2026-12-14:post": {
+      "sent_at": "2026-12-14T02:16:33.930397+03:30",
+      "kind": "post",
+      "family": "seller_questions",
+      "message_ids": [
+        495
+      ]
     }
   },
-  "last_reel_family": "market_psychology",
-  "last_post_family": "ad_red_flags",
+  "last_reel_family": "hidden_costs",
+  "last_post_family": "seller_questions",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -4305,9 +4321,9 @@
       "message_id": 492
     }
   },
-  "last_health_report_date": "2026-12-13",
-  "last_health_report_at": "2026-12-13T02:30:30.470115+03:30",
+  "last_health_report_date": "2026-12-14",
+  "last_health_report_at": "2026-12-14T02:16:03.316677+03:30",
   "last_health_report_message_ids": [
-    487
+    493
   ]
 }
