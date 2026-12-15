@@ -896,10 +896,26 @@
       "message_ids": [
         495
       ]
+    },
+    "2026-12-15:reel": {
+      "sent_at": "2026-12-15T06:57:52.164739+03:30",
+      "kind": "reel",
+      "family": "resale_value",
+      "message_ids": [
+        499
+      ]
+    },
+    "2026-12-15:post": {
+      "sent_at": "2026-12-15T06:58:04.265891+03:30",
+      "kind": "post",
+      "family": "price_checklist",
+      "message_ids": [
+        500
+      ]
     }
   },
-  "last_reel_family": "hidden_costs",
-  "last_post_family": "seller_questions",
+  "last_reel_family": "resale_value",
+  "last_post_family": "price_checklist",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -4329,9 +4345,9 @@
       "message_id": 497
     }
   },
-  "last_health_report_date": "2026-12-14",
-  "last_health_report_at": "2026-12-14T02:16:03.316677+03:30",
+  "last_health_report_date": "2026-12-15",
+  "last_health_report_at": "2026-12-15T06:57:39.396270+03:30",
   "last_health_report_message_ids": [
-    493
+    498
   ]
 }
