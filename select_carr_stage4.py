@@ -41,6 +41,7 @@ BUY_REQUEST_RENDER_REVISION = 'r4'
 
 
 TARGET_CHANNELS = (
+    'select_carrr',
     'select_carr',
 )
 
