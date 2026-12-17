@@ -2778,6 +2778,12 @@
       "content_key": "opportunity:r10:099b7530a6f1a61e77a177a4350c3ebe7ca0806e85da8aa8fe83dded4621fc47",
       "post_id": "6b22d5ee0cbafbb111e62187",
       "published_at": "2026-12-16T18:18:32.374692+00:00"
+    },
+    "select_carr|opportunity:r10:1e1f98907642ce0f474dabb9c7cf36107a654419cfa384737d6287fca0b8f325": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:1e1f98907642ce0f474dabb9c7cf36107a654419cfa384737d6287fca0b8f325",
+      "post_id": "6b243143b5fafaab5ff5736a",
+      "published_at": "2026-12-17T19:00:29.281094+00:00"
     }
   },
   "story_cursors": {
@@ -2790,7 +2796,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-16T18:18:32.376991+00:00",
+  "story_last_published_at": "2026-12-17T19:00:29.283990+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
