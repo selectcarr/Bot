@@ -2795,8 +2795,8 @@
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
   "story_last_kind": "opportunity",
-  "scheduler_last_seen_at": "2026-12-17T13:33:09.817514+00:00",
-  "scheduler_last_tehran_time": "2026-12-17T17:03:09.815695+03:30",
+  "scheduler_last_seen_at": "2026-12-17T13:34:42.093651+00:00",
+  "scheduler_last_tehran_time": "2026-12-17T17:04:42.091670+03:30",
   "scheduler_last_due_modes": [
     "market"
   ]
