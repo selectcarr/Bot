@@ -1,4 +1,4 @@
-📊 گزارش مدیریتی Select Carr — 2026-12-16
+📊 گزارش مدیریتی Select Carr — 2026-12-17
 
 1) ورودی و معامله
 • دیل‌های ثبت‌شده امروز: 3
@@ -34,13 +34,13 @@
 • درخواست مدل‌دار کافی ثبت نشده.
 
 7) تغییرات قیمتی مدل‌ها
-• Saipa Shahin اتوماتیک 1404: میانه 2,700,000,000 → 4,029,000,000 تومان در 43 روز (+49.2٪)
-• Peugeot 206 دنده‌ای 1394: میانه 1,150,000,000 → 1,580,000,000 تومان در 61 روز (+37.4٪)
-• Hyundai Tucson اتوماتیک 2015: میانه 5,340,000,000 → 7,250,000,000 تومان در 32 روز (+35.8٪)
+• Peugeot Pars دنده‌ای 1401: میانه 1,588,000,000 → 2,450,000,000 تومان در 59 روز (+54.3٪)
+• Saipa Shahin اتوماتیک 1404: میانه 2,700,000,000 → 4,029,000,000 تومان در 44 روز (+49.2٪)
+• Peugeot 206 دنده‌ای 1394: میانه 1,150,000,000 → 1,580,000,000 تومان در 62 روز (+37.4٪)
 
 8) وضعیت Buffer برای Community / DM
 • @select_carr: کامنت=ok, Reply=True, DM=نامشخص
 • @select_carrr: کامنت=ok, Reply=True, DM=نامشخص
-• ریشه‌های عمومی مرتبط در API: Query=ندارد | Mutation=ندارد
+• ریشه‌های عمومی مرتبط در API: Query=engagementById,engagementConversationById,engagementConversations,engagementCountsByChannelIds,engagementCountsByPostIds,engagementInboxByChannelIds,engagementInboxByPostIds,engagementOwnCountsByPostIds,engagementScoreForChannels,postsWithEngagements | Mutation=replyToEngagement,undismissEngagement,dismissEngagement,reactToEngagement,dismissAllEngagementsByChannelIds,dismissAllEngagementsByPostId
 
 یادداشت: آمار Buffer معمولاً روزانه تازه می‌شود و ممکن است تا حدود ۲۴ ساعت تأخیر داشته باشد.
