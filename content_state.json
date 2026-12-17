@@ -928,9 +928,17 @@
       "message_ids": [
         504
       ]
+    },
+    "2026-12-17:reel": {
+      "sent_at": "2026-12-17T17:38:48.468164+03:30",
+      "kind": "reel",
+      "family": "buying_timing",
+      "message_ids": [
+        512
+      ]
     }
   },
-  "last_reel_family": "scam_red_flags",
+  "last_reel_family": "buying_timing",
   "last_post_family": "inspection_checklist",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
@@ -4393,9 +4401,9 @@
       "message_id": 509
     }
   },
-  "last_health_report_date": "2026-12-16",
-  "last_health_report_at": "2026-12-16T06:24:04.694132+03:30",
+  "last_health_report_date": "2026-12-17",
+  "last_health_report_at": "2026-12-17T17:38:27.473383+03:30",
   "last_health_report_message_ids": [
-    502
+    511
   ]
 }
