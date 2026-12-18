@@ -944,9 +944,17 @@
       "message_ids": [
         514
       ]
+    },
+    "2026-12-18:reel": {
+      "sent_at": "2026-12-18T17:15:47.227286+03:30",
+      "kind": "reel",
+      "family": "cheap_trap",
+      "message_ids": [
+        518
+      ]
     }
   },
-  "last_reel_family": "buying_timing",
+  "last_reel_family": "cheap_trap",
   "last_post_family": "documents",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
