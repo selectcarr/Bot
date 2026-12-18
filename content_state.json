@@ -4439,6 +4439,14 @@
       "content_key": "opportunity:r10:099b7530a6f1a61e77a177a4350c3ebe7ca0806e85da8aa8fe83dded4621fc47",
       "channel": "select_carrr",
       "message_id": 519
+    },
+    "select_carrr|opportunity:r10:1e1f98907642ce0f474dabb9c7cf36107a654419cfa384737d6287fca0b8f325": {
+      "status": "notified",
+      "notified_at": "2026-12-18T22:09:39.516911+03:30",
+      "published_at": "2026-12-18T18:37:33.853863+00:00",
+      "content_key": "opportunity:r10:1e1f98907642ce0f474dabb9c7cf36107a654419cfa384737d6287fca0b8f325",
+      "channel": "select_carrr",
+      "message_id": 520
     }
   },
   "last_health_report_date": "2026-12-17",
