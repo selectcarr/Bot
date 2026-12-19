@@ -1,19 +1,42 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-19T10:27:25.953243+00:00",
+  "generated_at": "2026-12-19T11:35:06.266572+00:00",
   "mode": "cars",
   "stories": [],
   "market_post": null,
-  "car_price_key": null,
-  "car_price_slides": [],
+  "car_price_key": "cars:2026-12-19",
+  "car_price_slides": [
+    {
+      "key": "cars:2026-12-19:01",
+      "path": "stage4_runtime/post_car_prices_01.jpeg"
+    },
+    {
+      "key": "cars:2026-12-19:02",
+      "path": "stage4_runtime/post_car_prices_02.jpeg"
+    },
+    {
+      "key": "cars:2026-12-19:03",
+      "path": "stage4_runtime/post_car_prices_03.jpeg"
+    },
+    {
+      "key": "cars:2026-12-19:04",
+      "path": "stage4_runtime/post_car_prices_04.jpeg"
+    }
+  ],
   "buy_request_story": {
     "enabled": true,
     "source": "sc_intake_submissions"
   },
   "source_posts_scanned": 239,
-  "car_candidate_posts": 4,
+  "car_candidate_posts": 5,
   "car_candidates_recent": [
+    {
+      "post_id": "57518",
+      "published_at": "2026-12-19T10:47:26+00:00",
+      "tehran_date": "2026-12-19",
+      "rows": 62
+    },
     {
       "post_id": "57480",
       "published_at": "2026-12-18T19:53:53+00:00",
@@ -40,5 +63,9 @@
     }
   ],
   "car_max_rows_detected": 67,
-  "car_previous_day_fallback_allowed": false
+  "car_previous_day_fallback_allowed": false,
+  "car_source_post_id": "57518",
+  "car_source_published_at": "2026-12-19T10:47:26+00:00",
+  "car_source_tehran_date": "2026-12-19",
+  "car_fallback_previous_day": false
 }
