@@ -1,14 +1,14 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-22T08:37:17.641963+00:00",
+  "generated_at": "2026-12-22T10:41:01.693678+00:00",
   "mode": "story_queue",
   "stories": [
     {
       "kind": "opportunity",
-      "entity_id": "436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae",
-      "key": "opportunity:r10:436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae",
-      "path": "stage4_runtime/story_01_opportunity_049da3ecd4.jpeg"
+      "entity_id": "3fdc6d07a2c34c28b05d0c4526b278ad3bdd676632a8016d6bccda075e9ecd02",
+      "key": "opportunity:r10:3fdc6d07a2c34c28b05d0c4526b278ad3bdd676632a8016d6bccda075e9ecd02",
+      "path": "stage4_runtime/story_01_opportunity_c03456bcb3.jpeg"
     }
   ],
   "market_post": null,
