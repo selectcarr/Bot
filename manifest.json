@@ -1,29 +1,69 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-22T16:07:54.531482+00:00",
-  "mode": "story_queue",
-  "stories": [
+  "generated_at": "2026-12-22T19:43:08.629031+00:00",
+  "mode": "cars",
+  "stories": [],
+  "market_post": null,
+  "car_price_key": "cars:2026-12-22",
+  "car_price_slides": [
     {
-      "kind": "opportunity",
-      "entity_id": "8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795",
-      "key": "opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795",
-      "path": "stage4_runtime/story_01_opportunity_eceda0eedf.jpeg"
+      "key": "cars:2026-12-22:01",
+      "path": "stage4_runtime/post_car_prices_01.jpeg"
+    },
+    {
+      "key": "cars:2026-12-22:02",
+      "path": "stage4_runtime/post_car_prices_02.jpeg"
+    },
+    {
+      "key": "cars:2026-12-22:03",
+      "path": "stage4_runtime/post_car_prices_03.jpeg"
+    },
+    {
+      "key": "cars:2026-12-22:04",
+      "path": "stage4_runtime/post_car_prices_04.jpeg"
+    },
+    {
+      "key": "cars:2026-12-22:05",
+      "path": "stage4_runtime/post_car_prices_05.jpeg"
     }
   ],
-  "market_post": null,
-  "car_price_key": null,
-  "car_price_slides": [],
   "buy_request_story": {
     "enabled": true,
     "source": "sc_intake_submissions"
   },
-  "buyer_seen": 0,
-  "buyer_valid": 0,
-  "buyer_rejected": 0,
-  "buyer_rejection_reasons": {},
-  "opportunity_pending": 33,
-  "story_manual_time_override": false,
-  "story_queue_status": "story_batch_ready",
-  "story_batch_size": 1
+  "source_posts_scanned": 238,
+  "car_candidate_posts": 4,
+  "car_candidates_recent": [
+    {
+      "post_id": "57779",
+      "published_at": "2026-12-22T11:44:03+00:00",
+      "tehran_date": "2026-12-22",
+      "rows": 65
+    },
+    {
+      "post_id": "57677",
+      "published_at": "2026-12-21T10:39:12+00:00",
+      "tehran_date": "2026-12-21",
+      "rows": 65
+    },
+    {
+      "post_id": "57646",
+      "published_at": "2026-12-20T18:38:00+00:00",
+      "tehran_date": "2026-12-20",
+      "rows": 1
+    },
+    {
+      "post_id": "57587",
+      "published_at": "2026-12-20T10:16:06+00:00",
+      "tehran_date": "2026-12-20",
+      "rows": 65
+    }
+  ],
+  "car_max_rows_detected": 65,
+  "car_previous_day_fallback_allowed": false,
+  "car_source_post_id": "57779",
+  "car_source_published_at": "2026-12-22T11:44:03+00:00",
+  "car_source_tehran_date": "2026-12-22",
+  "car_fallback_previous_day": false
 }
