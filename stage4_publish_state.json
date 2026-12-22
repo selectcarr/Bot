@@ -2946,6 +2946,18 @@
       "content_key": "market:2026-12-22",
       "post_id": "6b2a53f60a319e7d22878854",
       "published_at": "2026-12-22T10:42:07.551196+00:00"
+    },
+    "select_carrr|opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795",
+      "post_id": "6b2aa05de579553fbbdbe69e",
+      "published_at": "2026-12-22T16:08:08.207505+00:00"
+    },
+    "select_carr|opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795",
+      "post_id": "6b2aa068c2400027f5e49dec",
+      "published_at": "2026-12-22T16:08:18.961119+00:00"
     }
   },
   "story_cursors": {
@@ -2958,7 +2970,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-22T10:41:22.279788+00:00",
+  "story_last_published_at": "2026-12-22T16:08:18.964086+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
