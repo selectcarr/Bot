@@ -2934,6 +2934,18 @@
       "content_key": "opportunity:r10:3fdc6d07a2c34c28b05d0c4526b278ad3bdd676632a8016d6bccda075e9ecd02",
       "post_id": "6b2a53c74922e6db937dbc69",
       "published_at": "2026-12-22T10:41:22.277667+00:00"
+    },
+    "select_carrr|market:2026-12-22": {
+      "channel": "select_carrr",
+      "content_key": "market:2026-12-22",
+      "post_id": "6b2a53eb450091ed15fe70c6",
+      "published_at": "2026-12-22T10:41:58.057595+00:00"
+    },
+    "select_carr|market:2026-12-22": {
+      "channel": "select_carr",
+      "content_key": "market:2026-12-22",
+      "post_id": "6b2a53f60a319e7d22878854",
+      "published_at": "2026-12-22T10:42:07.551196+00:00"
     }
   },
   "story_cursors": {
