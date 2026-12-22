@@ -4719,6 +4719,22 @@
       "content_key": "opportunity:r10:8e49ba025096911d67784055f3276738179e4fe762a174704bf18525c9bf9795",
       "channel": "select_carr",
       "message_id": 549
+    },
+    "select_carrr|cars:2026-12-22": {
+      "status": "notified",
+      "notified_at": "2026-12-22T23:15:28.800634+03:30",
+      "published_at": "2026-12-22T19:43:48.473097+00:00",
+      "content_key": "cars:2026-12-22",
+      "channel": "select_carrr",
+      "message_id": 550
+    },
+    "select_carr|cars:2026-12-22": {
+      "status": "notified",
+      "notified_at": "2026-12-22T23:15:28.800656+03:30",
+      "published_at": "2026-12-22T19:43:58.936769+00:00",
+      "content_key": "cars:2026-12-22",
+      "channel": "select_carr",
+      "message_id": 550
     }
   },
   "last_health_report_date": "2026-12-22",
