@@ -2910,6 +2910,18 @@
       "content_key": "opportunity:r10:f804d43581255b1b8536ef4e7cb29e6eca2d9f9206ef5556c64b26dedce2cc35",
       "post_id": "6b295d4d187740d85a367c6d",
       "published_at": "2026-12-21T17:09:43.936642+00:00"
+    },
+    "select_carrr|opportunity:r10:436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae",
+      "post_id": "6b2a36c1080fe2ef03adeeec",
+      "published_at": "2026-12-22T08:37:30.867626+00:00"
+    },
+    "select_carr|opportunity:r10:436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:436f82600e4cb2a9754a577ee3e6df2c8a0c865d3059a2792d0e2b6c9c956fae",
+      "post_id": "6b2a36cba8dc0bdb3e69652b",
+      "published_at": "2026-12-22T08:37:39.161966+00:00"
     }
   },
   "story_cursors": {
@@ -2922,7 +2934,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-21T17:09:43.938319+00:00",
+  "story_last_published_at": "2026-12-22T08:37:39.164127+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
