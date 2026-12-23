@@ -4735,6 +4735,22 @@
       "content_key": "cars:2026-12-22",
       "channel": "select_carr",
       "message_id": 550
+    },
+    "select_carrr|opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9": {
+      "status": "notified",
+      "notified_at": "2026-12-23T11:15:26.481353+03:30",
+      "published_at": "2026-12-23T07:44:07.422210+00:00",
+      "content_key": "opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9",
+      "channel": "select_carrr",
+      "message_id": 552
+    },
+    "select_carr|opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9": {
+      "status": "notified",
+      "notified_at": "2026-12-23T11:15:26.481377+03:30",
+      "published_at": "2026-12-23T07:44:17.911366+00:00",
+      "content_key": "opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9",
+      "channel": "select_carr",
+      "message_id": 552
     }
   },
   "last_health_report_date": "2026-12-22",
