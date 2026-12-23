@@ -4751,6 +4751,38 @@
       "content_key": "opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9",
       "channel": "select_carr",
       "message_id": 552
+    },
+    "select_carrr|opportunity:r10:7b1b4cb1c33220b8b3a72b8ce7eb70aee4dd3fb31f6a7327defc34da97ec298e": {
+      "status": "notified",
+      "notified_at": "2026-12-23T14:06:04.732092+03:30",
+      "published_at": "2026-12-23T10:32:56.609841+00:00",
+      "content_key": "opportunity:r10:7b1b4cb1c33220b8b3a72b8ce7eb70aee4dd3fb31f6a7327defc34da97ec298e",
+      "channel": "select_carrr",
+      "message_id": 553
+    },
+    "select_carr|opportunity:r10:7b1b4cb1c33220b8b3a72b8ce7eb70aee4dd3fb31f6a7327defc34da97ec298e": {
+      "status": "notified",
+      "notified_at": "2026-12-23T14:06:04.732118+03:30",
+      "published_at": "2026-12-23T10:33:06.209150+00:00",
+      "content_key": "opportunity:r10:7b1b4cb1c33220b8b3a72b8ce7eb70aee4dd3fb31f6a7327defc34da97ec298e",
+      "channel": "select_carr",
+      "message_id": 553
+    },
+    "select_carrr|market:2026-12-23": {
+      "status": "notified",
+      "notified_at": "2026-12-23T14:06:05.265422+03:30",
+      "published_at": "2026-12-23T10:33:39.864506+00:00",
+      "content_key": "market:2026-12-23",
+      "channel": "select_carrr",
+      "message_id": 554
+    },
+    "select_carr|market:2026-12-23": {
+      "status": "notified",
+      "notified_at": "2026-12-23T14:06:05.265475+03:30",
+      "published_at": "2026-12-23T10:33:50.246359+00:00",
+      "content_key": "market:2026-12-23",
+      "channel": "select_carr",
+      "message_id": 554
     }
   },
   "last_health_report_date": "2026-12-22",
