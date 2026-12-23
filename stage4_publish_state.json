@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:c3f0c716322d771bb80bb114d864f935eb84c05993eb1eab3e6bda64619cc70f": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:c3f0c716322d771bb80bb114d864f935eb84c05993eb1eab3e6bda64619cc70f",
+      "post_id": "6b2c1f9c2880381f190b19a3",
+      "published_at": "2026-12-23T19:23:18.069304+00:00"
+    },
+    "select_carrr|opportunity:r10:c3f0c716322d771bb80bb114d864f935eb84c05993eb1eab3e6bda64619cc70f": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:c3f0c716322d771bb80bb114d864f935eb84c05993eb1eab3e6bda64619cc70f",
+      "post_id": "6b2c1f92c060091c44823bc9",
+      "published_at": "2026-12-23T19:23:08.426897+00:00"
+    },
     "select_carr|market:2026-12-23": {
       "channel": "select_carr",
       "content_key": "market:2026-12-23",
@@ -2988,18 +3000,6 @@
       "content_key": "market:2026-09-30",
       "post_id": "6abd56b6d94b607cf6092b97",
       "published_at": "2026-09-30T18:36:47.903553+00:00"
-    },
-    "select_carr|market:2026-09-30": {
-      "channel": "select_carr",
-      "content_key": "market:2026-09-30",
-      "post_id": "6abd56acb13d27f4904f9ffb",
-      "published_at": "2026-09-30T18:36:38.429166+00:00"
-    },
-    "select_carrr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
-      "channel": "select_carrr",
-      "content_key": "opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb",
-      "post_id": "6abd3af6b5b6f849a580436c",
-      "published_at": "2026-09-30T16:38:21.865950+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-23T10:33:06.211398+00:00",
+  "story_last_published_at": "2026-12-23T19:23:18.071694+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
