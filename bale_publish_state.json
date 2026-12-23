@@ -8059,6 +8059,32 @@
           "media_group_id": "2172181162705304375"
         }
       ]
+    },
+    "bale|opportunity:r10:c0f34cd1dfbf3bfb5dcb6a980e220420eb25dd0c137623745426190676b296e9": {
+      "result": {
+        "message_id": 657,
+        "from": {
+          "id": 1342369143,
+          "is_bot": true,
+          "first_name": "",
+          "last_name": ""
+        },
+        "date": 1798011914,
+        "chat": {
+          "id": 4718241208,
+          "type": "group"
+        },
+        "photo": [
+          {
+            "file_id": "423273912:-6761481077199331583:1:e824f59e464252b20c9731bd105f6962b3787a035ab73c19bfca6955459d8dc9774c770bd4b5d8c0",
+            "file_unique_id": "423273912:-6761481077199331583:1:e824f59e464252b20c9731bd105f6962b3787a035ab73c19bfca6955459d8dc9774c770bd4b5d8c0",
+            "width": 835,
+            "height": 1465,
+            "file_size": 596909
+          }
+        ],
+        "caption": "فرصت خرید خودرو\n\nبرای دریافت\n✅بهترین فرصت های خرید و فروش خودروی خودتان\n✅و قیمت روز خودروها\n✅و قیمت طلا و دلار ،\nحتما با ما همراه باشد .\n@select_carr\n@select_carrr"
+      }
     }
   }
 }
