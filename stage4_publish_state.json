@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:1b60999246c69f8924be01018137c51f39a34399c4434f482d1ae39a27309f16": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:1b60999246c69f8924be01018137c51f39a34399c4434f482d1ae39a27309f16",
+      "post_id": "6b2d6e2cbc1a406ff0b9df6b",
+      "published_at": "2026-12-24T19:10:47.409749+00:00"
+    },
+    "select_carrr|opportunity:r10:1b60999246c69f8924be01018137c51f39a34399c4434f482d1ae39a27309f16": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:1b60999246c69f8924be01018137c51f39a34399c4434f482d1ae39a27309f16",
+      "post_id": "6b2d6e2317c09749fe1534f0",
+      "published_at": "2026-12-24T19:10:36.785417+00:00"
+    },
     "select_carr|opportunity:r10:40193f3bb21b0c7ca949c3326f0f14c73e81efa15b26258cb2c971da61b62cac": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:40193f3bb21b0c7ca949c3326f0f14c73e81efa15b26258cb2c971da61b62cac",
@@ -2988,18 +3000,6 @@
       "content_key": "cars:2026-10-01",
       "post_id": "6abe3f76160ef0fb5a9dd176",
       "published_at": "2026-10-01T11:09:53.155469+00:00"
-    },
-    "select_carr|cars:2026-10-01": {
-      "channel": "select_carr",
-      "content_key": "cars:2026-10-01",
-      "post_id": "6abe3f6cf9db557f4936bdb9",
-      "published_at": "2026-10-01T11:09:42.688063+00:00"
-    },
-    "select_carrr|cars:2026-09-30": {
-      "channel": "select_carrr",
-      "content_key": "cars:2026-09-30",
-      "post_id": "6abd5cf2f0f3b40f40ef5c93",
-      "published_at": "2026-09-30T19:03:24.321233+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-24T10:48:41.525078+00:00",
+  "story_last_published_at": "2026-12-24T19:10:47.411703+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
