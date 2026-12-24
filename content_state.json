@@ -1016,10 +1016,26 @@
       "message_ids": [
         548
       ]
+    },
+    "2026-12-24:reel": {
+      "sent_at": "2026-12-24T18:16:59.171446+03:30",
+      "kind": "reel",
+      "family": "resale_value",
+      "message_ids": [
+        560
+      ]
+    },
+    "2026-12-24:post": {
+      "sent_at": "2026-12-24T18:17:10.455496+03:30",
+      "kind": "post",
+      "family": "price_checklist",
+      "message_ids": [
+        561
+      ]
     }
   },
-  "last_reel_family": "market_psychology",
-  "last_post_family": "ad_red_flags",
+  "last_reel_family": "resale_value",
+  "last_post_family": "price_checklist",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -4817,9 +4833,9 @@
       "message_id": 558
     }
   },
-  "last_health_report_date": "2026-12-23",
-  "last_health_report_at": "2026-12-23T18:15:58.914992+03:30",
+  "last_health_report_date": "2026-12-24",
+  "last_health_report_at": "2026-12-24T18:16:47.185063+03:30",
   "last_health_report_message_ids": [
-    555
+    559
   ]
 }
