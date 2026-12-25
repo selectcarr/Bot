@@ -1032,10 +1032,26 @@
       "message_ids": [
         561
       ]
+    },
+    "2026-12-25:reel": {
+      "sent_at": "2026-12-25T18:10:00.530523+03:30",
+      "kind": "reel",
+      "family": "scam_red_flags",
+      "message_ids": [
+        566
+      ]
+    },
+    "2026-12-25:post": {
+      "sent_at": "2026-12-25T18:10:16.868382+03:30",
+      "kind": "post",
+      "family": "inspection_checklist",
+      "message_ids": [
+        567
+      ]
     }
   },
-  "last_reel_family": "resale_value",
-  "last_post_family": "price_checklist",
+  "last_reel_family": "scam_red_flags",
+  "last_post_family": "inspection_checklist",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -4865,9 +4881,9 @@
       "message_id": 564
     }
   },
-  "last_health_report_date": "2026-12-24",
-  "last_health_report_at": "2026-12-24T18:16:47.185063+03:30",
+  "last_health_report_date": "2026-12-25",
+  "last_health_report_at": "2026-12-25T18:09:43.815139+03:30",
   "last_health_report_message_ids": [
-    559
+    565
   ]
 }
