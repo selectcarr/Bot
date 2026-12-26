@@ -4895,6 +4895,22 @@
       "content_key": "opportunity:r10:862f4fbeee22e7fdb91c79fb24dedec2e93f7ec79bf8ed646ce5d8bf9d0ace95",
       "channel": "select_carr",
       "message_id": 568
+    },
+    "select_carrr|opportunity:r10:86528df18b5ebfc4a09e82bcc90c7d64fbb4f95298db04921a0587e34619c015": {
+      "status": "notified",
+      "notified_at": "2026-12-26T13:20:20.974138+03:30",
+      "published_at": "2026-12-26T09:49:00.318713+00:00",
+      "content_key": "opportunity:r10:86528df18b5ebfc4a09e82bcc90c7d64fbb4f95298db04921a0587e34619c015",
+      "channel": "select_carrr",
+      "message_id": 570
+    },
+    "select_carr|opportunity:r10:86528df18b5ebfc4a09e82bcc90c7d64fbb4f95298db04921a0587e34619c015": {
+      "status": "notified",
+      "notified_at": "2026-12-26T13:20:20.974159+03:30",
+      "published_at": "2026-12-26T09:49:07.599332+00:00",
+      "content_key": "opportunity:r10:86528df18b5ebfc4a09e82bcc90c7d64fbb4f95298db04921a0587e34619c015",
+      "channel": "select_carr",
+      "message_id": 570
     }
   },
   "last_health_report_date": "2026-12-25",
