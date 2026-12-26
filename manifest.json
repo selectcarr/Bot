@@ -1,7 +1,7 @@
 {
   "version": "2.10.0",
   "render_revision": "r10",
-  "generated_at": "2026-12-26T10:28:55.349708+00:00",
+  "generated_at": "2026-12-26T13:52:14.278628+00:00",
   "mode": "market",
   "stories": [],
   "market_post": null,
@@ -11,5 +11,5 @@
     "enabled": true,
     "source": "sc_intake_submissions"
   },
-  "source_posts_scanned": 238
+  "source_posts_scanned": 237
 }
