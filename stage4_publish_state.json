@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:39522a5b304d880dfe9efb096d109b0f2cae417aad9aae6acc58c79a248a80f3": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:39522a5b304d880dfe9efb096d109b0f2cae417aad9aae6acc58c79a248a80f3",
+      "post_id": "6b3001046a8dfd2bf75383a3",
+      "published_at": "2026-12-26T18:01:51.778793+00:00"
+    },
+    "select_carrr|opportunity:r10:39522a5b304d880dfe9efb096d109b0f2cae417aad9aae6acc58c79a248a80f3": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:39522a5b304d880dfe9efb096d109b0f2cae417aad9aae6acc58c79a248a80f3",
+      "post_id": "6b3000f7e8f6f9c9e76691cf",
+      "published_at": "2026-12-26T18:01:37.866183+00:00"
+    },
     "select_carr|opportunity:r10:c588bfb942f04b47016fb5179761f856840ef5ba500728ace679e4d7b5f350e8": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:c588bfb942f04b47016fb5179761f856840ef5ba500728ace679e4d7b5f350e8",
@@ -2988,18 +3000,6 @@
       "content_key": "cars:2026-10-03",
       "post_id": "6ac164b27ff895d757ba9986",
       "published_at": "2026-10-03T20:25:33.062296+00:00"
-    },
-    "select_carr|cars:2026-10-03": {
-      "channel": "select_carr",
-      "content_key": "cars:2026-10-03",
-      "post_id": "6ac164a8fec59133948673e7",
-      "published_at": "2026-10-03T20:25:22.608197+00:00"
-    },
-    "select_carrr|opportunity:r7:f0016984b806c8b9942343e0d9a17577875010c0b5a39e8dac92ad2ea54a936c": {
-      "channel": "select_carrr",
-      "content_key": "opportunity:r7:f0016984b806c8b9942343e0d9a17577875010c0b5a39e8dac92ad2ea54a936c",
-      "post_id": "6ac14db33bfd38430fed778a",
-      "published_at": "2026-10-03T18:47:22.693060+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-26T15:57:21.613888+00:00",
+  "story_last_published_at": "2026-12-26T18:01:51.780675+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
