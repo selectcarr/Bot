@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:fa6ef9124c7e1fd6c0d24b0dbeb8cd1b0d27f57eb5da51aca57bacbed5a31d77": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:fa6ef9124c7e1fd6c0d24b0dbeb8cd1b0d27f57eb5da51aca57bacbed5a31d77",
+      "post_id": "6b32a516308dc3a0c63647fe",
+      "published_at": "2026-12-28T18:06:24.434897+00:00"
+    },
+    "select_carrr|opportunity:r10:fa6ef9124c7e1fd6c0d24b0dbeb8cd1b0d27f57eb5da51aca57bacbed5a31d77": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:fa6ef9124c7e1fd6c0d24b0dbeb8cd1b0d27f57eb5da51aca57bacbed5a31d77",
+      "post_id": "6b32a50bbea3262700f4a151",
+      "published_at": "2026-12-28T18:06:13.968038+00:00"
+    },
     "select_carr|opportunity:r10:66453c2486af69d45e5143128773302c64723bb8e779fd52d98fb1ed814f4a29": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:66453c2486af69d45e5143128773302c64723bb8e779fd52d98fb1ed814f4a29",
@@ -2988,18 +3000,6 @@
       "content_key": "opportunity:r8:de6129b9d0dba95e8c5a56b294b232df5dc2315a5da332f46da99440d6c48fcb",
       "post_id": "6ac3cbacda066553d756495c",
       "published_at": "2026-10-05T16:09:26.330090+00:00"
-    },
-    "select_carr|opportunity:r8:de6129b9d0dba95e8c5a56b294b232df5dc2315a5da332f46da99440d6c48fcb": {
-      "channel": "select_carr",
-      "content_key": "opportunity:r8:de6129b9d0dba95e8c5a56b294b232df5dc2315a5da332f46da99440d6c48fcb",
-      "post_id": "6ac3cba1802ad37fad8c2900",
-      "published_at": "2026-10-05T16:09:15.881735+00:00"
-    },
-    "select_carrr|opportunity:r7:3f626603b1afceab01ea2d847306957e622c695cd6233f2576610b56b9087369": {
-      "channel": "select_carrr",
-      "content_key": "opportunity:r7:3f626603b1afceab01ea2d847306957e622c695cd6233f2576610b56b9087369",
-      "post_id": "6ac2a51563761da98b596660",
-      "published_at": "2026-10-04T19:12:27.907436+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-28T17:17:51.412317+00:00",
+  "story_last_published_at": "2026-12-28T18:06:24.436765+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
