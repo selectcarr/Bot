@@ -5167,6 +5167,22 @@
       "content_key": "opportunity:r10:7c15bf7d4d4bb88651029b8dd7c69686b8c728dd53ca7c5aa9a7b21183a8f57f",
       "channel": "select_carr",
       "message_id": 597
+    },
+    "select_carrr|opportunity:r10:82b5009c7a8dc45609462cfc1a8f63d4b0ec805d01a9b4125c2c506bfd5eb2a3": {
+      "status": "notified",
+      "notified_at": "2026-12-29T20:05:41.179866+03:30",
+      "published_at": "2026-12-29T16:34:16.754230+00:00",
+      "content_key": "opportunity:r10:82b5009c7a8dc45609462cfc1a8f63d4b0ec805d01a9b4125c2c506bfd5eb2a3",
+      "channel": "select_carrr",
+      "message_id": 598
+    },
+    "select_carr|opportunity:r10:82b5009c7a8dc45609462cfc1a8f63d4b0ec805d01a9b4125c2c506bfd5eb2a3": {
+      "status": "notified",
+      "notified_at": "2026-12-29T20:05:41.179886+03:30",
+      "published_at": "2026-12-29T16:34:27.211087+00:00",
+      "content_key": "opportunity:r10:82b5009c7a8dc45609462cfc1a8f63d4b0ec805d01a9b4125c2c506bfd5eb2a3",
+      "channel": "select_carr",
+      "message_id": 598
     }
   },
   "last_health_report_date": "2026-12-29",
