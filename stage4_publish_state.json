@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:7c15bf7d4d4bb88651029b8dd7c69686b8c728dd53ca7c5aa9a7b21183a8f57f": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:7c15bf7d4d4bb88651029b8dd7c69686b8c728dd53ca7c5aa9a7b21183a8f57f",
+      "post_id": "6b33d898ee76f8b08e041ed0",
+      "published_at": "2026-12-29T15:58:24.367010+00:00"
+    },
+    "select_carrr|opportunity:r10:7c15bf7d4d4bb88651029b8dd7c69686b8c728dd53ca7c5aa9a7b21183a8f57f": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:7c15bf7d4d4bb88651029b8dd7c69686b8c728dd53ca7c5aa9a7b21183a8f57f",
+      "post_id": "6b33d88e2a68e87cc6651ec1",
+      "published_at": "2026-12-29T15:58:15.966564+00:00"
+    },
     "select_carr|opportunity:r10:cb7f959935c5de8ea6a4216a9dd3a54eb16a558118ec7c5bbf971dbcc5fc0166": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:cb7f959935c5de8ea6a4216a9dd3a54eb16a558118ec7c5bbf971dbcc5fc0166",
@@ -2988,18 +3000,6 @@
       "content_key": "cars:2026-10-07",
       "post_id": "6ac6865128e9cd44033fe891",
       "published_at": "2026-10-07T17:50:20.101410+00:00"
-    },
-    "select_carr|cars:2026-10-07": {
-      "channel": "select_carr",
-      "content_key": "cars:2026-10-07",
-      "post_id": "6ac6864728e9cd44033fdac3",
-      "published_at": "2026-10-07T17:50:09.603802+00:00"
-    },
-    "select_carrr|market:2026-10-07": {
-      "channel": "select_carrr",
-      "content_key": "market:2026-10-07",
-      "post_id": "6ac564b2b77273576dc1b5fb",
-      "published_at": "2026-10-06T21:14:34.566073+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-29T15:32:23.419232+00:00",
+  "story_last_published_at": "2026-12-29T15:58:24.368785+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
