@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:00e5b620d2c734757bfea2ec5f057b7f28a7a9f80fdd3e7558f2f747055196c0": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:00e5b620d2c734757bfea2ec5f057b7f28a7a9f80fdd3e7558f2f747055196c0",
+      "post_id": "6b336c2f7ea0379e22291aa6",
+      "published_at": "2026-12-29T08:15:53.834574+00:00"
+    },
+    "select_carrr|opportunity:r10:00e5b620d2c734757bfea2ec5f057b7f28a7a9f80fdd3e7558f2f747055196c0": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:00e5b620d2c734757bfea2ec5f057b7f28a7a9f80fdd3e7558f2f747055196c0",
+      "post_id": "6b336c2628d8733306f53259",
+      "published_at": "2026-12-29T08:15:43.382011+00:00"
+    },
     "select_carr|opportunity:r10:530b5cfabcde3bc4ae3c2ec3ad87d27ff9983dceaaa341d97e73c4fa3b793a86": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:530b5cfabcde3bc4ae3c2ec3ad87d27ff9983dceaaa341d97e73c4fa3b793a86",
@@ -2988,18 +3000,6 @@
       "content_key": "opportunity:r9:898c4417288fc40cf6574b4221cb8042e1f37267a84953f3a8c6342c6e81f961",
       "post_id": "6ac51c0269aec55670a901cf",
       "published_at": "2026-10-06T16:04:29.424312+00:00"
-    },
-    "select_carr|opportunity:r9:898c4417288fc40cf6574b4221cb8042e1f37267a84953f3a8c6342c6e81f961": {
-      "channel": "select_carr",
-      "content_key": "opportunity:r9:898c4417288fc40cf6574b4221cb8042e1f37267a84953f3a8c6342c6e81f961",
-      "post_id": "6ac51bf73a27afac4f4e4718",
-      "published_at": "2026-10-06T16:04:18.518131+00:00"
-    },
-    "select_carrr|market:2026-10-06": {
-      "channel": "select_carrr",
-      "content_key": "market:2026-10-06",
-      "post_id": "6ac4e9e8601f82eda02c26e8",
-      "published_at": "2026-10-06T12:30:42.237013+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-29T07:33:50.336497+00:00",
+  "story_last_published_at": "2026-12-29T08:15:53.837439+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
