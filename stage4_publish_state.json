@@ -1,6 +1,18 @@
 {
   "version": 2,
   "published": {
+    "select_carr|opportunity:r10:c00f22ec5eb3f99429ef54215cb2461c22ef3bc7033cc403682cf08d90e26268": {
+      "channel": "select_carr",
+      "content_key": "opportunity:r10:c00f22ec5eb3f99429ef54215cb2461c22ef3bc7033cc403682cf08d90e26268",
+      "post_id": "6b34d5b1929979eff7b6c12c",
+      "published_at": "2026-12-30T09:58:18.210340+00:00"
+    },
+    "select_carrr|opportunity:r10:c00f22ec5eb3f99429ef54215cb2461c22ef3bc7033cc403682cf08d90e26268": {
+      "channel": "select_carrr",
+      "content_key": "opportunity:r10:c00f22ec5eb3f99429ef54215cb2461c22ef3bc7033cc403682cf08d90e26268",
+      "post_id": "6b34d5aaf4fbbd13cc3deed1",
+      "published_at": "2026-12-30T09:58:09.802189+00:00"
+    },
     "select_carr|opportunity:r10:228645a9868b600b69417315b329e28ac33179a59e878a13b69b3b837fbf4116": {
       "channel": "select_carr",
       "content_key": "opportunity:r10:228645a9868b600b69417315b329e28ac33179a59e878a13b69b3b837fbf4116",
@@ -2988,18 +3000,6 @@
       "content_key": "market:2026-10-08",
       "post_id": "6ac7662c2b303c75a3d5909d",
       "published_at": "2026-10-08T09:45:24.813560+00:00"
-    },
-    "select_carr|market:2026-10-08": {
-      "channel": "select_carr",
-      "content_key": "market:2026-10-08",
-      "post_id": "6ac76622deb9a4752ced9d9f",
-      "published_at": "2026-10-08T09:45:16.308147+00:00"
-    },
-    "select_carrr|opportunity:r9:a199b44ebe7c64dd427beda9c6a0267886f220bf118331c2e7fb329f94e53fc8": {
-      "channel": "select_carrr",
-      "content_key": "opportunity:r9:a199b44ebe7c64dd427beda9c6a0267886f220bf118331c2e7fb329f94e53fc8",
-      "post_id": "6ac69d924b237fa33e4441ae",
-      "published_at": "2026-10-07T19:29:29.486367+00:00"
     }
   },
   "story_cursors": {
@@ -3012,7 +3012,7 @@
       "key": ""
     }
   },
-  "story_last_published_at": "2026-12-29T17:38:12.807307+00:00",
+  "story_last_published_at": "2026-12-30T09:58:18.212780+00:00",
   "story_queue_initialized": true,
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
