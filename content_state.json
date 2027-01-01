@@ -1144,10 +1144,26 @@
       "message_ids": [
         611
       ]
+    },
+    "2027-01-01:reel": {
+      "sent_at": "2027-01-01T19:15:15.888314+03:30",
+      "kind": "reel",
+      "family": "seller_questions",
+      "message_ids": [
+        617
+      ]
+    },
+    "2027-01-01:post": {
+      "sent_at": "2027-01-01T19:15:31.345749+03:30",
+      "kind": "post",
+      "family": "market_myths",
+      "message_ids": [
+        618
+      ]
     }
   },
-  "last_reel_family": "market_psychology",
-  "last_post_family": "ad_red_flags",
+  "last_reel_family": "seller_questions",
+  "last_post_family": "market_myths",
   "instagram_notification_initialized": true,
   "instagram_notified_tokens": {
     "select_carr|opportunity:4ec42efb5bc38d0c9a10c504312182c620f4b2a1c030b4b0b7d2d30028998afb": {
@@ -5345,9 +5361,9 @@
       "message_id": 614
     }
   },
-  "last_health_report_date": "2026-12-31",
-  "last_health_report_at": "2026-12-31T18:42:52.598760+03:30",
+  "last_health_report_date": "2027-01-01",
+  "last_health_report_at": "2027-01-01T19:15:00.215065+03:30",
   "last_health_report_message_ids": [
-    609
+    616
   ]
 }
