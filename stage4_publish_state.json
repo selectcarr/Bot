@@ -3017,7 +3017,7 @@
   "story_queue_initialized_at": "2026-10-06T12:35:20.222663+00:00",
   "story_queue_policy_version": 2,
   "story_last_kind": "opportunity",
-  "scheduler_last_seen_at": "2027-01-02T00:02:31.440768+00:00",
-  "scheduler_last_tehran_time": "2027-01-02T03:32:31.439375+03:30",
+  "scheduler_last_seen_at": "2027-01-02T00:05:00.220974+00:00",
+  "scheduler_last_tehran_time": "2027-01-02T03:35:00.219861+03:30",
   "scheduler_last_due_modes": []
 }
